@@ -1,0 +1,25 @@
+{
+  "name": "careeros",
+  "version": "1.1.0",
+  "private": true,
+  "description": "CareerOS — an evidence-first career operating system. Claims are capped by proof.",
+  "type": "module",
+  "packageManager": "bun@1.4.5",
+  "trustedDependencies": [],
+  "scripts": {
+    "dev": "bun dev-server.js",
+    "start": "bun dev-server.js",
+    "test": "bun test",
+    "lint": "eslint .",
+    "check": "node scripts/check.js",
+    "build": "node scripts/build-static.js",
+    "check:release": "node scripts/check-release.js",
+    "quality": "bun run lint && bun run check && bun test && bun run check:release"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.16.0",
+    "globals": "17.15.0",
+    "happy-dom": "21.0.4"
+  }
+}

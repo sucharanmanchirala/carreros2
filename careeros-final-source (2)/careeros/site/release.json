@@ -1,0 +1,21 @@
+{
+  "version": "420ff0259f73ad11",
+  "mode": "local-deterministic",
+  "source": "public/",
+  "assets": [
+    "agent-request.js",
+    "app.js",
+    "career-agent.js",
+    "data.js",
+    "html.js",
+    "hyderabad.js",
+    "kernel.js",
+    "logo.svg",
+    "rubric.js",
+    "share.js",
+    "state.js",
+    "styles.css",
+    "ui.js",
+    "views.js"
+  ]
+}
